@@ -1,0 +1,19 @@
+{
+  "name": "角落小夥伴五子棋",
+  "short_name": "角落五子棋",
+  "description": "水墨山水風五子棋，支援棋盤視角、落子音效、MQTT 網路對戰與聊天室。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8f0e6",
+  "theme_color": "#edf4ed",
+  "icons": [
+    {
+      "src": "icons/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
